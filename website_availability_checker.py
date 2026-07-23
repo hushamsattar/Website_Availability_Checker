@@ -20,6 +20,7 @@ def check_service(url):
             return True, response.status_code
         else:
             return False, response.status_code
+    # In case of other issues like DNS failure or a timeout
     except requests.RequestException:
         return False, None
 
